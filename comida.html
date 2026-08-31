@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rider's Garage - Food, Bikes & Good Times</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/unified.css">
+</head>
+
+<body class="menu-page">
+
+  <!-- NAVBAR CON 5 BOTONES DE NAVEGACIÓN -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#"><i class="fa-solid fa-motorcycle me-2"></i>RIDER'S GARAGE</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="cv.html">CV</a>
+          </li>
+          <li class="nav-item">
+            <a href="app.html" class="nav-link" data-i18n="navHome">motolink</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="juego.html" class="nav-link" data-i18n="navFeatures">motojump</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="guardian.html" class="nav-link" data-i18n="navHowItWorks">Product
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a href="comida.html" class="nav-link active" data-i18n="navHowItWorks">Menu
+            </a>
+          </li>
+
+         
+          <li class="nav-item">
+            <a href="descripcion.html" class="nav-link">Description</a>
+          </li>
+          <li class="nav-item">
+            <a href="critica.html" class="nav-link">Critique</a>
+          </li>
+          <li class="nav-item">
+            <a href="video.html" class="nav-link">Video</a>
+          </li>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="final.html">Final</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SLIDE 01: HERO / PORTADA -->
+  <section id="inicio" class="hero-section text-center text-lg-start">
+    <div class="container my-5">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <span class="badge-custom mb-2 d-inline-block">MENU & RESTAURANT PRESENTATION</span>
+          <h1 class="display-1 fw-bold text-uppercase text-white">RIDER'S<br><span
+              style="color: var(--primary-red);">GARAGE</span></h1>
+          <h3 class="text-warning mb-3">FOOD • BIKES • GOOD TIMES</h3>
+          <p class="lead text-light mb-4">A motorcycle-inspired restaurant serving bold flavors, casual meals, and a
+            great atmosphere.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#menu" class="btn btn-danger btn-lg"><i class="fa-solid fa-utensils me-2"></i>View Menu</a>
+            <a href="#contacto" class="btn btn-outline-light btn-lg"><i class="fa-solid fa-clock me-2"></i>Hours</a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center mt-4 mt-lg-0">
+          <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=600&q=80"
+            class="img-fluid rounded-4 shadow-lg border border-secondary" alt="Motorcycle Style">
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>RIDER'S GARAGE • FOOD, BIKES & GOOD TIMES</span>
+        <span>01</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 02: CONCEPT & TARGET -->
+  <section id="concepto" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80"
+            class="img-fluid rounded-3 shadow" alt="Restaurant Front">
+        </div>
+        <div class="col-md-6">
+          <h2 class="section-title h1 text-uppercase">WELCOME TO RIDER'S GARAGE</h2>
+          <p class="fs-5 text-warning">A place where great food meets motorcycle culture.</p>
+
+          <div class="garage-card mb-4">
+            <h3 class="text-danger"><i class="fa-solid fa-compass me-2"></i>OUR CONCEPT</h3>
+            <p class="mb-0">A casual restaurant inspired by the freedom of the road. We combine comfort food, fresh
+              ingredients, friendly service, and a unique biker atmosphere.</p>
+          </div>
+
+          <div class="garage-card">
+            <h3 class="text-warning"><i class="fa-solid fa-users me-2"></i>TARGET CUSTOMERS</h3>
+            <p class="mb-0">Motorcycle riders • Families • Teenagers • Food lovers</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>RIDER'S GARAGE • FOOD, BIKES & GOOD TIMES</span>
+        <span>02</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="first-impressions" id="primeras" aria-labelledby="menu-first-title">
+    <div class="container first-impressions-layout">
+      <div>
+        <span class="section-tag">FIRST IMPRESSIONS</span>
+        <h2 id="menu-first-title">Where food meets <span>the open road.</span></h2>
+      </div>
+      <div class="first-impressions-copy">
+        <p>Rider's Garage is a motorcycle-inspired restaurant concept for riders, families, teenagers, and anyone looking for a relaxed meal with character.</p>
+        <p>The menu focuses on accessible comfort food, generous portions, and bold flavors, while the visual identity turns the restaurant into a social stop built around bikes and good times.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENÚ COMPLETO (SLIDES 03, 04, 05, 06) -->
+  <section id="menu" class="py-5 bg-black">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="display-4 fw-bold text-uppercase">OUR MENU</h2>
+        <p class="text-muted">Explore our options made to fuel your ride.</p>
+      </div>
+
+      <!-- SLIDE 03: STARTERS -->
+      <div class="mb-5">
+        <div class="d-flex align-items-center mb-3">
+          <i class="fa-solid fa-bowl-food fs-2 text-danger me-3"></i>
+          <div>
+            <h3 class="h2 mb-0">STARTERS</h3>
+            <small class="text-muted">Small plates made to start your ride with great flavor.</small>
+          </div>
+        </div>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="garage-card">
+              <div class="d-flex justify-content-between align-items-center">
+                <h5>◆ Loaded Fries</h5>
+                <span class="price-tag">$5</span>
+              </div>
+              <p class="small text-muted mb-0">Crispy fries with melted cheese, bacon, and our special sauce.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="garage-card">
+              <div class="d-flex justify-content-between align-items-center">
+                <h5>◆ Chicken Wings</h5>
+                <span class="price-tag">$7</span>
+              </div>
+              <p class="small text-muted mb-0">Six crispy wings served with our signature barbecue sauce.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="garage-card">
+              <div class="d-flex justify-content-between align-items-center">
+                <h5>◆ Onion Rings</h5>
+                <span class="price-tag">$4</span>
+              </div>
+              <p class="small text-muted mb-0">Crunchy onion rings served with homemade garlic sauce.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="garage-card">
+              <div class="d-flex justify-content-between align-items-center">
+                <h5>◆ Mini Tacos</h5>
+                <span class="price-tag">$6</span>
+              </div>
+              <p class="small text-muted mb-0">Five mini tacos filled with chicken, vegetables, and cheese.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="garage-card">
+              <div class="d-flex justify-content-between align-items-center">
+                <h5>◆ Garlic Bread</h5>
+                <span class="price-tag">$3</span>
+              </div>
+              <p class="small text-muted mb-0">Warm, crispy bread with garlic butter and fresh herbs.</p>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>RIDER'S GARAGE • FOOD, BIKES & GOOD TIMES</span><span>03</span></div>
+      </div>
+
+      <!-- SLIDE 04: MAIN COURSES -->
+      <div class="mb-5 my-5">
+        <div class="d-flex align-items-center mb-3">
+          <i class="fa-solid fa-burger fs-2 text-danger me-3"></i>
+          <div>
+            <h3 class="h2 mb-0">MAIN COURSES</h3>
+            <small class="text-muted">Big flavors, generous portions, and road-ready energy.</small>
+          </div>
+        </div>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="garage-card">
+              <div class="d-flex justify-content-between align-items-center">
+                <h5>● Rider Burger</h5>
+                <span class="price-tag">$10</span>
+              </div>
+              <p class="small text-muted mb-0">Grilled beef, cheese, lettuce, tomato, and special sauce.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="garage-card">
+              <div class="d-flex justify-content-between align-items-center">
+                <h5>● Biker Chicken</h5>
+                <span class="price-tag">$12</span>
+              </div>
+              <p class="small text-muted mb-0">Grilled chicken breast with fries and fresh salad.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="garage-card">
+              <div class="d-flex justify-content-between align-items-center">
+                <h5>● Garage Pizza</h5>
+                <span class="price-tag">$11</span>
+              </div>
+              <p class="small text-muted mb-0">Pepperoni, cheese, mushrooms, and peppers on a crispy base.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="garage-card">
+              <div class="d-flex justify-content-between align-items-center">
+                <h5>● Road Dog</h5>
+                <span class="price-tag">$8</span>
+              </div>
+              <p class="small text-muted mb-0">Sausage, cheese, crispy onions, and special sauce.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="garage-card">
+              <div class="d-flex justify-content-between align-items-center">
+                <h5>● Highway Pasta</h5>
+                <span class="price-tag">$13</span>
+              </div>
+              <p class="small text-muted mb-0">Creamy pasta with chicken, mushrooms, and parmesan.</p>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>RIDER'S GARAGE • FOOD, BIKES & GOOD TIMES</span><span>04</span></div>
+      </div>
+
+      <!-- SLIDE 05 & 06: DESSERTS & DRINKS -->
+      <div class="row g-4">
+        <!-- DESSERTS -->
+        <div class="col-lg-6">
+          <div class="d-flex align-items-center mb-3">
+            <i class="fa-solid fa-cake-candles fs-2 text-warning me-3"></i>
+            <div>
+              <h3 class="h2 mb-0">DESSERTS</h3>
+              <small class="text-muted">Finish your meal with something sweet.</small>
+            </div>
+          </div>
+          <div class="d-flex flex-column gap-2">
+            <div class="garage-card p-3">
+              <div class="d-flex justify-content-between"><span>★ Chocolate Cake</span><span class="price-tag">$6</span>
+              </div>
+              <small class="text-muted">Soft chocolate cake served with vanilla ice cream.</small>
+            </div>
+            <div class="garage-card p-3">
+              <div class="d-flex justify-content-between"><span>★ Strawberry Cheesecake</span><span
+                  class="price-tag">$6</span></div>
+              <small class="text-muted">Creamy cheesecake topped with fresh strawberry sauce.</small>
+            </div>
+            <div class="garage-card p-3">
+              <div class="d-flex justify-content-between"><span>★ Ice Cream</span><span class="price-tag">$4</span>
+              </div>
+              <small class="text-muted">Three scoops: chocolate, vanilla, or strawberry.</small>
+            </div>
+            <div class="garage-card p-3">
+              <div class="d-flex justify-content-between"><span>★ Chocolate Donuts</span><span
+                  class="price-tag">$5</span></div>
+              <small class="text-muted">Three warm donuts covered with chocolate and sugar.</small>
+            </div>
+            <div class="garage-card p-3">
+              <div class="d-flex justify-content-between"><span>★ Cookie Sundae</span><span class="price-tag">$6</span>
+              </div>
+              <small class="text-muted">Warm chocolate-chip cookie served with vanilla ice cream.</small>
+            </div>
+          </div>
+          <div class="slide-footer"><span>RIDER'S GARAGE</span><span>05</span></div>
+        </div>
+
+        <!-- DRINKS -->
+        <div class="col-lg-6">
+          <div class="d-flex align-items-center mb-3">
+            <i class="fa-solid fa-glass-water fs-2 text-warning me-3"></i>
+            <div>
+              <h3 class="h2 mb-0">DRINKS</h3>
+              <small class="text-muted">Cold, fresh, and perfect for every stop.</small>
+            </div>
+          </div>
+          <div class="d-flex flex-column gap-2">
+            <div class="garage-card p-3">
+              <div class="d-flex justify-content-between"><span>○ Classic Soda</span><span class="price-tag">$3</span>
+              </div>
+              <small class="text-muted">Coca-Cola, Sprite, or Fanta served cold.</small>
+            </div>
+            <div class="garage-card p-3">
+              <div class="d-flex justify-content-between"><span>○ Fresh Lemonade</span><span class="price-tag">$4</span>
+              </div>
+              <small class="text-muted">Refreshing homemade lemonade with fresh lemons.</small>
+            </div>
+            <div class="garage-card p-3">
+              <div class="d-flex justify-content-between"><span>○ Tropical Juice</span><span class="price-tag">$4</span>
+              </div>
+              <small class="text-muted">Mango and passion fruit juice with a tropical twist.</small>
+            </div>
+            <div class="garage-card p-3">
+              <div class="d-flex justify-content-between"><span>○ Hot Coffee</span><span class="price-tag">$3</span>
+              </div>
+              <small class="text-muted">Freshly brewed Colombian coffee.</small>
+            </div>
+            <div class="garage-card p-3">
+              <div class="d-flex justify-content-between"><span>○ Strawberry Smoothie</span><span
+                  class="price-tag">$5</span></div>
+              <small class="text-muted">Creamy strawberry smoothie made with milk.</small>
+            </div>
+          </div>
+          <div class="slide-footer"><span>RIDER'S GARAGE</span><span>06</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SLIDE 07: LIMITED-TIME SPECIAL -->
+  <section id="promos" class="py-5">
+    <div class="container">
+      <div class="combo-box p-4 p-md-5 text-center text-white">
+        <span class="badge bg-warning text-dark font-heading fs-5 mb-2">LIMITED-TIME SPECIAL</span>
+        <h2 class="display-3 fw-bold text-uppercase mb-0">BIKER COMBO</h2>
+        <div class="display-1 fw-bold text-warning my-2">$15</div>
+        <p class="fs-4 mb-3">Rider Burger + Loaded Fries + Soda</p>
+        <p class="lead">The perfect meal for your next stop.</p>
+        <div class="mt-4 pt-3 border-top border-warning d-inline-block">
+          <p class="fw-bold text-uppercase mb-0"><i class="fa-solid fa-fire me-2"></i>ASK ABOUT TODAY'S SPECIALS</p>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>RIDER'S GARAGE • FOOD, BIKES & GOOD TIMES</span>
+        <span>07</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 08 & 09: HOURS, SERVICES & FOOTER -->
+  <section id="contacto" class="py-5 bg-black">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <!-- HOURS & SERVICES -->
+        <div class="col-lg-6">
+          <div class="garage-card">
+            <h2 class="h1 text-danger mb-3">HOURS & SERVICES</h2>
+            <p class="text-muted">Everything you need for an easy and enjoyable visit.</p>
+
+            <h4 class="text-warning mt-4"><i class="fa-regular fa-clock me-2"></i>OPENING HOURS</h4>
+            <ul class="list-unstyled">
+              <li class="py-1 border-bottom border-dark">Monday – Friday: 11:00 AM – 10:00 PM</li>
+              <li class="py-1 border-bottom border-dark">Saturday: 11:00 AM – 11:00 PM</li>
+              <li class="py-1">Sunday: 12:00 PM – 8:00 PM</li>
+            </ul>
+
+            <div class="mt-4">
+              <p class="mb-2"><i class="fa-solid fa-check text-success me-2"></i><strong>Online Orders:</strong> YES
+                (Order your favorite meals through our website)</p>
+              <p class="mb-2"><i class="fa-solid fa-check text-success me-2"></i><strong>Delivery:</strong> YES (Fast
+                delivery available in nearby areas)</p>
+              <p class="mb-0"><i class="fa-solid fa-check text-success me-2"></i><strong>Reservations:</strong> YES
+                (Reserve your table by phone or online)</p>
+            </div>
+
+            <div class="mt-4 text-center p-2 bg-dark rounded border border-secondary">
+              <strong class="text-warning font-heading fs-5">OPEN • ORDER • RIDE • ENJOY</strong>
+            </div>
+          </div>
+          <div class="slide-footer"><span>RIDER'S GARAGE</span><span>08</span></div>
+        </div>
+
+        <!-- THANK YOU & CONTACT -->
+        <div class="col-lg-6">
+          <div class="garage-card text-center d-flex flex-column justify-content-center">
+            <h2 class="display-3 text-warning fw-bold">THANK YOU</h2>
+            <h3 class="text-uppercase mb-4">SEE YOU ON THE ROAD!</h3>
+
+            <h4 class="text-danger font-heading fs-2">RIDER'S GARAGE</h4>
+            <p class="text-muted">Food • Bikes • Good Times</p>
+
+            <div class="my-3 text-start d-inline-block mx-auto">
+              <p class="mb-2"><i class="fa-solid fa-phone text-danger me-3"></i> Phone:+57 3136536043</p>
+              <p class="mb-2"><i class="fa-solid fa-envelope text-danger me-3"></i> Email: hello@ridersgarage.com</p>
+              <p class="mb-0"><i class="fa-solid fa-globe text-danger me-3"></i> Website: www.ridersgarage.com</p>
+            </div>
+          </div>
+          <div class="slide-footer"><span>RIDER'S GARAGE</span><span>09</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-contact">
+        <p><strong>Autor:</strong> Javier Oswaldo Cubillos Cifuentes-guillermo gama diaz</p>
+        <p><strong>Telefono:</strong> <a href="tel:+573136536043">+57 3136536043</a></p>
+        <p><strong>Correo:</strong> <a
+            href="mailto:javieroswaldocubilloscifuentes@gmail.com">javieroswaldocubilloscifuentes@gmail.com</a></p>
+        <div class="footer-socials">
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="copyright">
+
+                <p>
+
+                    © 2026 MotoGuardian. Todos los derechos reservados.
+
+                </p>
+
+                <p>
+
+                    Designed to protect what moves you most.
+
+                </p>
+
+            </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/theme-toggle.js"></script>
+</body>
+
+</html>
